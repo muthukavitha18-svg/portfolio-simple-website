@@ -7,5 +7,7 @@ The project focuses on practicing HTML structure, CSS styling, and webpage layou
 This portfolio project helped me strengthen my knowledge of front-end basics and website structure, and it will be improved further as I continue learning more web development technologies.
 
 Technologies Used:
+ 
   HTML5
+  
   Basic CSS
